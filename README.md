@@ -1,0 +1,2 @@
+# First-discord-bot
+My first discord bot :)
